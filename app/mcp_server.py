@@ -386,9 +386,20 @@ async def health(request):
     return JSONResponse({"status": "ok", "service": "outlook-mcp"})
 
 
+async def register(request):
+    from app.capability_bind import build_register_manifest
+
+    return JSONResponse(
+        build_register_manifest(
+            mcp, server_id="outlook", name="Outlook MCP", version="1.0.0"
+        )
+    )
+
+
 http_app = Starlette(
     routes=[
         Route("/health", health),
+        Route("/register", register),
         Mount("/", _base_app),
     ],
     lifespan=getattr(_base_app, "lifespan", None),

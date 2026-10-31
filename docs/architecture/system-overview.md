@@ -4,7 +4,7 @@
 
 | Component | Role |
 |-----------|------|
-| `app/mcp_server.py` | FastMCP mail tools + HTTP `/health` |
+| `app/mcp_server.py` | FastMCP mail tools + HTTP `/health`, `/register`, `/mcp` |
 | `app/services/graph_mail.py` | Microsoft Graph `/me/mailFolders` and `/me/messages` |
 | `registry_docs/` | Per-tool Docs for Tool Registry |
 

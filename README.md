@@ -32,4 +32,8 @@ uvicorn app.mcp_server:http_app --host 0.0.0.0 --port 8000
 python -m unittest discover -s tests
 ```
 
+- Health: `GET /health`
+- Register: `GET /register`
+- MCP: `POST /mcp/`
+
 Publish: `Outlook MCP` / `http://outlook-mcp-main.mcp-tools.svc.cluster.local:8000`
